@@ -61,3 +61,7 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.3.2")
 
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
